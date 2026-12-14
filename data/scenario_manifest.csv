@@ -1,0 +1,8 @@
+case_id,description,kh_min_mD,kh_max_mD,kh_volume_weighted_mean_mD,P1_min_BHP_kPa,P2_min_BHP_kPa,P3_min_BHP_kPa,P4_min_BHP_kPa,BHW_schedule_m3_day
+H00,Original input deck; no changes,100.0,100,100.0,25000,25000,25000,25000,200;400;600;350;175
+H01,Homogeneous permeability sensitivity,50.0,50,50.0,25000,25000,25000,25000,200;400;600;350;175
+H02,Homogeneous permeability sensitivity,200.0,200,200.0,25000,25000,25000,25000,200;400;600;350;175
+H03,"Left 75 mD, center column 100 mD, right 125 mD",75.0,125,100.0,25000,25000,25000,25000,200;400;600;350;175
+H04,"Left 25 mD, center column 100 mD, right 175 mD",25.0,175,100.0,25000,25000,25000,25000,200;400;600;350;175
+H05,High-permeability diagonal band towards WELL-4; compensated background,80.409272,500,100.0,25000,25000,25000,25000,200;400;600;350;175
+O01,Homogeneous 100 mD; producer BHP differs between wells,100.0,100,100.0,25000,26000,27000,25000,200;400;600;350;175
