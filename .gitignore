@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+/crm_results/
+/crm_analysis/
+/pinn_results/
+/scog_figures/
+!reference/crm_results/
+!reference/crm_analysis/
+!reference/pinn_results/

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this computational package, please cite this software and the associated manuscript once published."
+title: "Physics-Informed Learning of Waterflood Capacitance Resistance Model Discrepancy: Reproducibility Package"
+type: software
+version: 1.0.0
+authors:
+  - given-names: Fiki
+    family-names: Hidayat
+  - given-names: Fajril
+    family-names: Ambia
+  - given-names: Dike Fitriansyah
+    family-names: Putra
+  - given-names: Muhammad Mahrus
+    family-names: Zain
+  - given-names: T M S
+    family-names: Astsauri
+  - given-names: M R Fajar
+    family-names: Syahputra
+keywords:
+  - waterflood
+  - capacitance resistance model
+  - physics-informed learning
+  - residual analysis
+  - reservoir simulation
